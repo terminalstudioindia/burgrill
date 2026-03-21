@@ -105,6 +105,13 @@
   pointer-events:none !important;
 }
 
+/* Always hide the star animation canvas in the preloader — replaced by custom text logo. */
+canvas.the-preloader__logo{
+  opacity:0 !important;
+  visibility:hidden !important;
+  pointer-events:none !important;
+}
+
 /* Match original logo positioning/size in header. */
 .the-header-desktop__logo__inner .header-logo,
 .the-header-mobile__logo__inner .header-logo{
